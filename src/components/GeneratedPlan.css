@@ -1,0 +1,25 @@
+.generated-plan-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.back-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: transparent;
+  border: none;
+  color: #00d9a3;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.back-button:hover {
+  transform: translateX(-4px);
+}
+
+.error-card {\n  background: rgba(255, 77, 77, 0.1);\n  border: 1px solid rgba(255, 77, 77, 0.3);\n  border-radius: 12px;\n  padding: 2rem;\n  text-align: center;\n  margin-bottom: 2rem;\n}\n\n.error-card h3 {\n  color: #ff6b6b;\n  margin: 0 0 1rem 0;\n  font-size: 1.3rem;\n}\n\n.error-card p {\n  color: #a0a0a0;\n  margin: 0 0 1.5rem 0;\n}\n\n.plan-header {\n  display: flex;\n  align-items: center;\n  justify-content: space-between;\n  margin-bottom: 2rem;\n}\n\n.plan-header h2 {\n  font-size: 1.8rem;\n  margin: 0;\n  color: #ffffff;\n  font-weight: 700;\n}\n\n.btn-regenerate {\n  display: flex;\n  align-items: center;\n  gap: 0.5rem;\n  padding: 0.75rem 1.5rem;\n  background: rgba(0, 217, 163, 0.1);\n  border: 1px solid rgba(0, 217, 163, 0.3);\n  border-radius: 8px;\n  color: #00d9a3;\n  font-weight: 600;\n  cursor: pointer;\n  transition: all 0.3s ease;\n}\n\n.btn-regenerate:hover {\n  background: rgba(0, 217, 163, 0.2);\n  border-color: rgba(0, 217, 163, 0.5);\n  transform: scale(1.05);\n}\n\n.meals-section {\n  margin-bottom: 3rem;\n}\n\n.meals-section h3 {\n  font-size: 1.3rem;\n  margin: 0 0 1.5rem 0;\n  color: #ffffff;\n  font-weight: 700;\n}\n\n.meals-container {\n  display: flex;\n  flex-direction: column;\n  gap: 2rem;\n}\n\n.meal-item {\n  background: rgba(255, 255, 255, 0.02);\n  border: 1px solid rgba(0, 217, 163, 0.1);\n  border-radius: 12px;\n  padding: 1.5rem;\n  transition: all 0.3s ease;\n}\n\n.meal-item:hover {\n  background: rgba(0, 217, 163, 0.05);\n  border-color: rgba(0, 217, 163, 0.2);\n}\n\n.meal-name-header {\n  display: flex;\n  justify-content: space-between;\n  align-items: center;\n  margin-bottom: 1rem;\n  padding-bottom: 1rem;\n  border-bottom: 1px solid rgba(0, 217, 163, 0.1);\n}\n\n.meal-name-header h4 {\n  font-size: 1.1rem;\n  margin: 0;\n  color: #ffffff;\n  font-weight: 600;\n}\n\n.btn-swap-meal {\n  padding: 0.5rem 1rem;\n  background: rgba(0, 217, 163, 0.15);\n  border: 1px solid rgba(0, 217, 163, 0.2);\n  border-radius: 6px;\n  color: #00d9a3;\n  font-weight: 600;\n  font-size: 0.85rem;\n  cursor: pointer;\n  transition: all 0.2s ease;\n}\n\n.btn-swap-meal:hover {\n  background: rgba(0, 217, 163, 0.25);\n  border-color: rgba(0, 217, 163, 0.4);\n}\n\n.plan-footer {\n  display: flex;\n  gap: 1rem;\n  padding-top: 2rem;\n  border-top: 1px solid rgba(0, 217, 163, 0.1);\n}\n\n.btn {\n  flex: 1;\n  padding: 1rem;\n  border: none;\n  border-radius: 8px;\n  font-weight: 600;\n  cursor: pointer;\n  transition: all 0.3s ease;\n  font-size: 0.95rem;\n}\n\n.btn-primary {\n  background: linear-gradient(135deg, #00d9a3 0%, #00c49a 100%);\n  color: #0f1419;\n}\n\n.btn-primary:hover {\n  transform: translateY(-2px);\n  box-shadow: 0 8px 20px rgba(0, 217, 163, 0.4);\n}\n\n.btn-secondary {\n  background: rgba(255, 255, 255, 0.1);\n  color: #ffffff;\n  border: 1px solid rgba(0, 217, 163, 0.2);\n}\n\n.btn-secondary:hover {\n  background: rgba(255, 255, 255, 0.15);\n  border-color: rgba(0, 217, 163, 0.4);\n}\n\n@media (max-width: 768px) {\n  .plan-header {\n    flex-direction: column;\n    align-items: flex-start;\n    gap: 1rem;\n  }\n\n  .plan-footer {\n    flex-direction: column;\n  }\n}\n", "path": "src/components/GeneratedPlan.css"}, {"message": "Add GeneratedPlan styling", "owner": "chrisrobertsonpt-ui", "repo": "anti-diet-meal-planner"}
